@@ -19,7 +19,6 @@ To generate additional entries for the rota, use `scripts/rota.py`.
 
 | Date       | Presenter   | Room |
 |------------|-------------|------|       
-| 2026-12-01 | Swati Ravi  | *online* |
 | 2026-12-08 | Shashanth   | 3.30 |
 | 2027-01-05 | *Catch up*  | 3.30 |
 | 2027-01-12 | Tom H       | 4.41 |
@@ -43,13 +42,31 @@ $^*$ Registration Only
 
 ## Minutes
 
+### 2026-12-01 Swati Ravi
+
+Presented Papers:
+
+[Discovery of Strong Energy-Dependent X-ray Polarization in the Intermediate State of GS 1354−64](https://arxiv.org/abs/2603.03463) (Ravi et al., 03-2026)
+
+- The paper looks at the first X-ray polarimetry of the BH XRB GS 1354−64 during its 2025–26 outburst. IXPE, with simultaneous NuSTAR data, caught the source in an intermediate state just after a bright flare and a failed state transition, with a ~5 Hz type-C QPO present.
+- They detect significant 2–8 keV polarisation (PD = $4.0 \pm 0.2$%, PA = $-1^\circ \pm 2^\circ$) at 14 $\sigma$. The PD rises steeply with energy, from ~2% at 2–3 keV to ~11% at 6.5–7 keV, the strongest such increase yet seen by IXPE in a BH XRB, while the PA stays constant with both energy and time.
+- Two spectropolarimetric pictures fit the data: (1) a disk and corona polarised at 90° to each other, or (2) an unpolarised disk plus a corona whose PD increases with energy. Option 1 fits slightly better but needs an implausibly high disk PD (>20%), so the favoured picture is a polarised Comptonising corona whose PD grows by ~1.5% keV $^{-1}$, as higher-energy photons have undergone more scatterings.
+- This points to the source keeping a strong, radially extended corona with a stable geometry during the transition. The ~4% PD is also consistent with a moderate-to-high inclination.
+
+[The Disk Awakens: IXPE's Sequel Observation of GS 1354−64 Suggests Changing-Look Behavior in the Steep-Power-Law State](https://arxiv.org/abs/2610.39384) (Ravi et al., 10-2026)
+
+- The paper looks at a follow-up IXPE observation of GS 1354−64 later in the same outburst, as the source faded in the steep-power-law (SPL) state.
+- Compared with the intermediate state, the PD drops to $2.3 \pm 0.2$% and its rise with energy flattens, while the PA stays the same ($5^\circ \pm 3^\circ$). The type-C QPO has disappeared and the disk is more prominent, showing a major reconfiguration of the accretion flow without any change in its projected orientation.
+- As the source fades from ~2.5% to ~1.6% $L_{\rm Edd}$, the light curve shows long (~$10^5$ s) troughs, giving two distinct tracks in the hardness–intensity diagram. During the troughs the disk is cooler and fainter, while the Comptonised component is unchanged, and the PD rises less steeply with energy. Variable absorption alone can't explain this, so the troughs differ from normal absorption dips.
+- The source seems to move back and forth between two accretion configurations near the soft-to-hard transition, similar to "flip-flop" behaviour. When the transition timescales are scaled by BH mass, they match changing-look AGN, making this a possible stellar-mass analogue.
+
 ### 2026-11-24 Andy
 
 Discussed Papers:
 
 [Simulation-Based Prediction of Black Hole Fe Kα Line Profiles](https://arxiv.org/abs/2605.20317) (Nagele et al., 05-2026)
 
-- The paper looks at predicting Fe K$\alpha$ line profiles directly from GRMHD simulation snapshots, by solving the line transfer with local ionisation and thermal balance.
+- The paper looks at predicting Fe K $\alpha$ line profiles directly from GRMHD simulation snapshots, by solving the line transfer with local ionisation and thermal balance.
 - The ionisation parameter falls steeply with radius ($\xi \propto r^{-1.5}$), so the disk near the ISCO is fully ionised and most of the line comes from $\gtrsim 10\,r_g$. Compton broadening and the mix of Fe ions also broaden the line, so broad lines don't necessarily require high spin.
 
 [Radio emission from a local Little Red Dot: a challenge to the ionized cocoon scenario](https://arxiv.org/abs/2611.24387) (Mazzolari et al., 11-2026)
