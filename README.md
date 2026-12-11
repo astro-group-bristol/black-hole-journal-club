@@ -42,6 +42,28 @@ $^*$ Registration Only
 
 ## Minutes
 
+### 2026-12-08 Shashanth
+
+Discussed Papers:
+
+[Delving into the depths of NGC 3783 with XRISM VII. Probing the Inner Broad-Line Region with Fe Kα Reverberation](https://arxiv.org/abs/2612.06095) (Zhao et al., 12-2026)
+
+- The paper looks at the 10-day XRISM/Resolve observation of NGC 3783, splitting the Fe K $\alpha$ complex into narrow (torus), intermediate (BLR) and broad (inner disk) components. The BLR component varies by ~15%.
+- Cross-correlating it with the 0.3–10 keV light curve gives a lag of ~1.9 light-days (~1150 $r_g$). This is comparable to the He II BLR radius and smaller than the Balmer-line region, and the line width matches C IV from HST/COS. This places the variable Fe K $\alpha$ in the inner, high-ionisation BLR and shows X-ray reverberation can probe the innermost BLR.
+
+[Extended shocks and jet–gas interaction in a z ≈ 3.5 radio AGN revealed by JWST/NIRSpec IFU](https://arxiv.org/abs/2612.06448) (Kukreti et al., 12-2026)
+
+- The paper looks at the high-redshift radio galaxy 4C+03.24 ($z \approx 3.5$) with JWST/NIRSpec IFU. Enhanced low-ionisation line ratios and high velocity dispersions ($\gtrsim 350$ km s $^{-1}$) out to ~10 kpc point to fast radiative shocks, i.e. mechanical feedback on nearly circumgalactic scales.
+- At ~15 kpc a dense (~$4 \times 10^3$ cm$^{-3}$), ~2 kpc gas structure likely deflects the jet, which drives shocks downstream without fully destroying the clouds. Shock-ionised gas makes up ~30% of the ionised gas mass and kinetic energy.
+
+Presented Paper: [Testing X-ray reprocessing through optical continuum reverberation mapping of the X-ray weak AGN Mrk 304](https://arxiv.org/abs/2611.35199) (Marculewicz et al., 11-2026)
+
+- The paper looks at whether the standard picture, in which X-rays from the corona irradiate the accretion disk and drive the UV/optical variability, works for the X-ray weak AGN Mrk 304. They use ~5.5 months of near-daily $ugriz$ monitoring from the Zowada Observatory, 8 years of ZTF data and archival NuSTAR data.
+- The inter-band lags increase with wavelength and broadly follow the thin-disk prediction ($\tau \propto \lambda^{4/3}$), but the normalisation is larger than expected for a disk. There are excess lags in the $u$ band (diffuse continuum from the BLR) and the $i$ band (H$\alpha$ contamination). The lags and luminosity put Mrk 304 right on the usual lag–luminosity relation, so its continuum lags look like any other AGN's.
+- The X-rays are too weak to drive this. The broadband X-ray luminosity is only ~19% of the variable disk luminosity ($L_X/L_{\rm disk} \approx 0.19$), below the ~0.25 threshold that MHD simulations find is needed for X-rays to drive reverberation.
+- Frequency-resolved lags show the signal only appears on timescales longer than ~30 days, with lags consistent with zero at higher frequencies. This means the reprocessing region is larger than ~30 light-days, much bigger than the disk.
+- Together this challenges X-ray disk reprocessing for this source. The lags more likely come from EUV light illuminating the BLR or a wind (diffuse continuum emission), or are not reverberation at all, e.g. magnetic corona–disk coupling or intrinsic disk fluctuations.
+
 ### 2026-12-01 Swati Ravi
 
 Presented Papers:
